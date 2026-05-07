@@ -3,6 +3,7 @@ body{
   display: flex;
   justify-content: center;
   align-items: center;
+  margin-top: 118px;
 }
 .container{
     display: flex;
@@ -44,5 +45,12 @@ background-color: rgb(222 42 42);
 
 .reset{
 background-color:#2592bfc2;
+
   
+}
+
+.reset:disabled{
+    background-color: #e5dbdb;
+    cursor: not-allowed;
+
 }

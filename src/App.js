@@ -80,7 +80,7 @@ render(){
       <p>{this.state.count}</p>
       <div className='btn-div'>
       <button onClick={this.decre} className='decre'>-</button>
-      <button onClick={this.reset} className='reset'>Reset</button>
+      <button onClick={this.reset} className='reset' disabled={this.state.count===0}>Reset</button>
       <button onClick={this.incre} className='incre'>+</button>
 
       </div>
